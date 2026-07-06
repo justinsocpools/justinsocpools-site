@@ -209,6 +209,7 @@
       </div>
     </div>
   </section>
+
 <!-- SERVICES SECTION (Clean, structured icon grid layout) -->
   <section id="services" class="w-full px-4 sm:px-8 md:px-12 py-20 bg-white">
     <div class="mx-auto">
@@ -291,6 +292,7 @@
       </div>
     </div>
   </section>
+
 <!-- SERVICE AREA SECTION (County-Wide Footprint) -->
   <section id="service-area" class="w-full px-4 sm:px-8 md:px-12 py-20 bg-slate-50 border-t border-b border-slate-100">
     <div class="mx-auto">
@@ -355,6 +357,7 @@
       </div>
     </div>
   </section>
+
   <!-- CONTACT SECTION (High-conversion form layout) -->
   <section id="contact" class="w-full px-4 sm:px-8 md:px-12 py-20 bg-white">
     <div class="mx-auto max-w-7xl">
@@ -403,9 +406,7 @@
         <!-- Right Column: Interactive HTML Form -->
         <div class="lg:col-span-7">
           <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 sm:p-10 shadow-xl">
-            <!-- Form Action URL will go inside the action="" attribute below later -->
             <!-- Form Action URL pointed to Web3Forms Endpoint -->
-            <!-- Update your opening form tag to look exactly like this: -->
             <form id="lead-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
               
               <!-- Hidden Web3Forms Setup Fields -->
@@ -515,6 +516,7 @@
 
     </div>
   </div>
+
 <!-- POOL & SPA MAINTENANCE MODAL CONTAINER -->
   <div id="maintenance-modal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4">
     <!-- Backdrop Overlay -->
@@ -578,84 +580,76 @@
       </div>
     </div>
   </div>
+
+<!-- EQUIPMENT DIAGNOSTICS MODAL CONTAINER -->
 <div id="equipment-modal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4">
     <div onclick="closeModal('equipment-modal')" class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
     
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-10 shadow-2xl relative z-10 transform scale-95 transition-transform duration-300 overflow-y-auto max-h-[90vh]">
+    <div class="bg-white rounded-3xl max-w-5xl w-full p-6 sm:p-10 shadow-2xl relative z-10 transform scale-95 transition-transform duration-300 overflow-y-auto max-h-[90vh]">
       
-      <button onclick="closeModal('equipment-modal')" class="absolute top-6 right-6 text-slate-400 hover:text-slate-600 font-bold text-xl cursor-pointer p-2">✕</button>
+      <button onclick="closeModal('equipment-modal')" class="absolute top-6 right-6 text-slate-400 hover:text-slate-600 font-bold text-xl cursor-pointer p-2 z-20">✕</button>
       
-      <div class="mb-6">
-        <span class="text-xs font-extrabold tracking-widest text-blue-600 uppercase">Service Deep Dive</span>
-        <h3 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Equipment Diagnostics</h3>
-        <p class="text-slate-500 font-medium text-sm mt-2">Pool equipment issues can develop gradually, making it difficult to spot problems early.</p>
-      </div>
-
-      <div class="space-y-6 border-t border-slate-100 pt-6">
+      <!-- Responsive Two-Column Layout Grid -->
+      <div class="grid md:grid-cols-12 gap-8 items-start pt-4">
         
-        <div>
-          <h4 class="text-base font-bold text-slate-900 mb-3">Signs Your Pool Equipment Needs Attention:</h4>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-slate-600 text-sm leading-relaxed">
-              <span class="flex-shrink-0 w-5 h-5 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center text-xs font-bold">!</span>
-              <span><strong class="text-slate-900 font-bold">Noisy Pumps:</strong> Unusual sounds like grinding or squealing indicate that internal components may be damaged or worn.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-600 text-sm leading-relaxed">
-              <span class="flex-shrink-0 w-5 h-5 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center text-xs font-bold">!</span>
-              <span><strong class="text-slate-900 font-bold">Weak Water Flow:</strong> If water circulation is inconsistent, your pool’s filtration system may be underperforming.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-600 text-sm leading-relaxed">
-              <span class="flex-shrink-0 w-5 h-5 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center text-xs font-bold">!</span>
-              <span><strong class="text-slate-900 font-bold">Temperature Inconsistencies:</strong> A malfunctioning pool heater can lead to uneven water temperatures, affecting comfort.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-600 text-sm leading-relaxed">
-              <span class="flex-shrink-0 w-5 h-5 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center text-xs font-bold">!</span>
-              <span><strong class="text-slate-900 font-bold">Higher Energy Bills:</strong> Equipment that isn’t operating efficiently often consumes more energy, increasing utility costs.</span>
-            </li>
-          </ul>
+        <!-- Left Side: Samantha's 3 Signs Infographic -->
+        <div class="md:col-span-5 w-full order-1 md:order-1">
+          <img 
+            src="/assets/images/3signs.jpg" 
+            alt="3 Signs Your Pool Needs Attention: Water level dropping, green spots, pump making louder noises than usual." 
+            class="w-full h-auto object-contain rounded-2xl shadow-md border border-slate-100"
+          >
         </div>
 
-        <hr class="border-slate-100">
+        <!-- Right Side: Structured Text Content Fields -->
+        <div class="md:col-span-7 space-y-6 order-2 md:order-2">
+          <div>
+            <span class="text-xs font-extrabold tracking-widest text-blue-600 uppercase">Service Deep Dive</span>
+            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Equipment Diagnostics</h3>
+            <p class="text-slate-500 font-medium text-sm mt-2">Pool equipment issues can develop gradually, making it difficult to spot problems early.</p>
+          </div>
 
-        <div>
-          <h4 class="text-base font-bold text-slate-900 mb-3">Systems We Repair &amp; Maintain:</h4>
-          <p class="text-slate-500 text-xs font-medium mb-4">At Justin's OC Pool &amp; Spa, we handle a wide range of hardware, ensuring all components work together seamlessly:</p>
-          
-          <ul class="space-y-3">
-            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-              <span><strong class="text-slate-900 font-bold">Pumps:</strong> From repairing impellers to replacing motors, we keep your pump running efficiently.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-              <span><strong class="text-slate-900 font-bold">Filters:</strong> We clean, repair, and replace sand, cartridge, and DE filters to maintain perfect water clarity.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-              <span><strong class="text-slate-900 font-bold">Heaters:</strong> Expert troubleshooting for common issues like ignition failure and thermostat malfunctions.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-              <span><strong class="text-slate-900 font-bold">Chlorinators &amp; Salt Systems:</strong> Complete diagnostics on sanitizer cells to manage chemical consistency.</span>
-            </li>
-            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-              <span><strong class="text-slate-900 font-bold">Automatic Cleaners:</strong> Maintenance on robotic and suction-based vacuums to keep the pool debris-free.</span>
-            </li>
-          </ul>
+          <div class="border-t border-slate-100 pt-4">
+            <h4 class="text-base font-bold text-slate-900 mb-3">Systems We Repair &amp; Maintain:</h4>
+            <p class="text-slate-500 text-xs font-medium mb-4">At Justin's OC Pool &amp; Spa, we handle a wide range of hardware, ensuring all components work together seamlessly:</p>
+            
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+                <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span><strong class="text-slate-900 font-bold">Pumps:</strong> From repairing impellers to replacing motors, we keep your pump running efficiently.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+                <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span><strong class="text-slate-900 font-bold">Filters:</strong> We clean, repair, and replace sand, cartridge, and DE filters to maintain perfect water clarity.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+                <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span><strong class="text-slate-900 font-bold">Heaters:</strong> Expert troubleshooting for common issues like ignition failure and thermostat malfunctions.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+                <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span><strong class="text-slate-900 font-bold">Chlorinators &amp; Salt Systems:</strong> Complete diagnostics on sanitizer cells to manage chemical consistency.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+                <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span><strong class="text-slate-900 font-bold">Automatic Cleaners:</strong> Maintenance on robotic and suction-based vacuums to keep the pool debris-free.</span>
+              </li>
+            </ul>
+          </div>
         </div>
 
       </div>
 
+      <!-- Combined Footer Execution Box -->
       <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
         <span class="text-xs font-bold text-slate-400">Professional Equipment Solutions</span>
         <a href="#contact" onclick="closeModal('equipment-modal')" class="w-full sm:w-auto text-center bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-xl shadow-md transition-all">
           Book This Service
         </a>
       </div>
-    </div> <!-- make sure this is a CLOSING tag with the forward slash -->
-  </div> <!-- Closes equipment-modal -->
-</div> <!-- Closes equipment-modal -->
+      
+    </div> 
+</div>
 
   <script>
     function openModal(id) {
@@ -718,9 +712,6 @@
     }
 
   </script>
-
-  
-  <!-- FOOTER SECTION (Legal & Compliance) -->
 
   <!-- FOOTER SECTION (Legal & Compliance) -->
   <footer class="w-full bg-slate-900 text-slate-400 px-4 sm:px-8 md:px-12 py-12 border-t border-slate-800">
