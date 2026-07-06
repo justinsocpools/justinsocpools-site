@@ -517,61 +517,67 @@
     </div>
   </div>
 
-<!-- POOL & SPA MAINTENANCE MODAL CONTAINER -->
-  <div id="maintenance-modal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4">
-    <!-- Backdrop Overlay -->
+<div id="maintenance-modal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4">
     <div onclick="closeModal('maintenance-modal')" class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
     
-    <!-- Modal Content Box -->
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-10 shadow-2xl relative z-10 transform scale-95 transition-transform duration-300 overflow-y-auto max-h-[90vh]">
+    <div class="bg-white rounded-3xl max-w-5xl w-full p-6 sm:p-10 shadow-2xl relative z-10 transform scale-95 transition-transform duration-300 overflow-y-auto max-h-[90vh]">
       
-      <!-- Close Button -->
-      <button onclick="closeModal('maintenance-modal')" class="absolute top-6 right-6 text-slate-400 hover:text-slate-600 font-bold text-xl cursor-pointer p-2">✕</button>
+      <button onclick="closeModal('maintenance-modal')" class="absolute top-6 right-6 text-slate-400 hover:text-slate-600 font-bold text-xl cursor-pointer p-2 z-20">✕</button>
       
-      <!-- Header -->
-      <div class="mb-6">
-        <span class="text-xs font-extrabold tracking-widest text-blue-600 uppercase">Service Deep Dive</span>
-        <h3 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Pool &amp; Spa Maintenance</h3>
-        <p class="text-slate-500 font-medium text-sm mt-2">Each maintenance visit focuses on evaluating water quality, identifying issues, and ensuring your equipment is functioning properly.</p>
-      </div>
-
-      <!-- Checklist Grid -->
-      <ul class="space-y-3.5 border-t border-slate-100 pt-6 mb-6">
-        <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-          <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-          <span>Full water chemistry testing with detailed reporting</span>
-        </li>
-        <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-          <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-          <span>Evaluation of heater, filter, and pool equipment</span>
-        </li>
-        <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-          <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-          <span>Identification of potential repair needs</span>
-        </li>
-        <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-          <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-          <span>Recommendations for system optimization</span>
-        </li>
-        <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
-          <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
-          <span>Filter cleaning and system checks as needed</span>
-        </li>
-      </ul>
-
-      <!-- Post-Visit Report Highlight Box -->
-      <div class="bg-blue-50/60 border border-blue-100 rounded-2xl p-4 flex items-start gap-3">
-        <div class="text-blue-600 mt-0.5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-          </svg>
+      <div class="grid md:grid-cols-12 gap-8 items-start pt-4">
+        
+        <div class="md:col-span-5 w-full order-1 md:order-1">
+          <img 
+            src="/assets/images/filter.jpg" 
+            alt="Filter Before and After: Cleaner water, better performance, longer equipment life." 
+            class="w-full h-auto object-contain rounded-2xl shadow-md border border-slate-100"
+          >
         </div>
-        <p class="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-          <strong class="text-slate-900 font-bold">After each visit:</strong> Clients receive a comprehensive digital report outlining all diagnostic findings and any recommended next steps.
-        </p>
+
+        <div class="md:col-span-7 space-y-6 order-2 md:order-2">
+          <div>
+            <span class="text-xs font-extrabold tracking-widest text-blue-600 uppercase">Service Deep Dive</span>
+            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Pool &amp; Spa Maintenance</h3>
+            <p class="text-slate-500 font-medium text-sm mt-2">Each maintenance visit focuses on evaluating water quality, identifying issues, and ensuring your equipment is functioning properly.</p>
+          </div>
+
+          <ul class="space-y-3.5 border-t border-slate-100 pt-6 mb-6">
+            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+              <span>Full water chemistry testing with detailed reporting</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+              <span>Evaluation of heater, filter, and pool equipment</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+              <span>Identification of potential repair needs</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+              <span>Recommendations for system optimization</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700 font-semibold text-sm">
+              <span class="flex-shrink-0 w-5 h-5 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-xs">✓</span>
+              <span>Filter cleaning and system checks as needed</span>
+            </li>
+          </ul>
+
+          <div class="bg-blue-50/60 border border-blue-100 rounded-2xl p-4 flex items-start gap-3">
+            <div class="text-blue-600 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
+              <strong class="text-slate-900 font-bold">After each visit:</strong> Clients receive a comprehensive digital report outlining all diagnostic findings and any recommended next steps.
+            </p>
+          </div>
+        </div>
+
       </div>
 
-      <!-- Action Footer -->
       <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
         <span class="text-xs font-bold text-slate-400">Complete Diagnostic Oversight</span>
         <a href="#contact" onclick="closeModal('maintenance-modal')" class="w-full sm:w-auto text-center bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-xl shadow-md transition-all">
