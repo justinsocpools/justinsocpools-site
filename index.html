@@ -122,9 +122,10 @@
 
   <!-- Content sections will live here next -->
   <!-- HERO SECTION (Inspired by Aqua Masters high-conversion layout) -->
+  <!-- HERO SECTION (High-Conversion Personal Layout featuring Justin) -->
   <section class="relative bg-gradient-to-b from-blue-50 to-white overflow-hidden py-16 lg:py-24">
     
-    <!-- Background Design Element: Subtle Water Wave/Splash Hint -->
+    <!-- Background Design Element: Subtle Water Splash Hint -->
     <div class="absolute inset-y-0 right-0 w-1/2 hidden lg:block">
       <div class="absolute inset-0 bg-blue-600/5 rounded-l-[200px] transform translate-x-20 scale-110 backdrop-blur-3xl"></div>
     </div>
@@ -171,38 +172,28 @@
 
         </div>
 
-        <!-- Right Column: Interactive Graphic Container -->
-        <div class="lg:col-span-5 relative">
-          <!-- Temporary Placeholder Card: We can swap this for a premium pool photo later -->
-          <div class="w-full aspect-[4/3] sm:aspect-video lg:aspect-square bg-gradient-to-br from-blue-600 to-cyan-500 rounded-3xl shadow-2xl p-8 flex flex-col justify-between text-white overflow-hidden relative group">
+        <!-- Right Column: Justin's Profile Image Stack with Overlay Details -->
+        <div class="lg:col-span-5 relative flex items-center justify-center">
+          <div class="w-full max-w-md aspect-square rounded-3xl shadow-2xl border-4 border-white overflow-hidden relative group">
             
-            <!-- Abstract background splash geometry -->
-            <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-white/10 rounded-full blur-2xl group-hover:scale-110 transition-transform duration-700"></div>
+            <!-- Justin's Photo Asset -->
+            <img 
+              src="/assets/images/justin.jpg" 
+              alt="Justin, Owner and Lead Technician of Justin's OC Pool & Spa" 
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            >
+
+            <!-- Bottom Floating Value Card (Glassmorphism Effect) -->
+            <div class="absolute bottom-4 left-4 right-4 bg-slate-900/80 backdrop-blur-md rounded-2xl p-4 border border-white/10 shadow-lg text-white">
+              <div class="flex items-center justify-between mb-1">
+                <h3 class="text-base font-black tracking-tight">Justin — Owner &amp; Operator</h3>
+                <span class="text-[10px] font-bold tracking-wider uppercase bg-blue-600 px-2 py-0.5 rounded-md text-blue-50">Local Care</span>
+              </div>
+              <p class="text-xs text-slate-300 font-medium leading-relaxed">
+                "We treat your backyard oasis like our own. Honest service, balanced water, and transparent communication every single week."
+              </p>
+            </div>
             
-            <div class="relative z-10">
-              <span class="text-xs font-bold tracking-widest uppercase bg-white/20 py-1 px-2.5 rounded-md backdrop-blur-sm">Premium Care</span>
-              <h3 class="text-2xl font-black mt-4 tracking-tight">Full-Service Maintenance Includes:</h3>
-            </div>
-
-            <ul class="space-y-3 relative z-10 font-semibold text-sm text-blue-50">
-              <li class="flex items-center gap-2.5">
-                <span class="p-0.5 bg-white/20 rounded-md text-white">✓</span> Complete Chemical & pH Balancing
-              </li>
-              <li class="flex items-center gap-2.5">
-                <span class="p-0.5 bg-white/20 rounded-md text-white">✓</span> Skimming, Brushing & Wall Scrubbing
-              </li>
-              <li class="flex items-center gap-2.5">
-                <span class="p-0.5 bg-white/20 rounded-md text-white">✓</span> Skimmer & Pump Basket Emptying
-              </li>
-              <li class="flex items-center gap-2.5">
-                <span class="p-0.5 bg-white/20 rounded-md text-white">✓</span> Equipment & Leak Inspections
-              </li>
-            </ul>
-
-            <div class="pt-4 border-t border-white/20 relative z-10 flex items-center justify-between text-xs font-bold tracking-wide uppercase text-blue-100">
-              <!--<span>Licensed & Insured</span>-->
-              <span>100% Satisfaction</span>
-            </div>
           </div>
         </div>
 
