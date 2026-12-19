@@ -48,7 +48,8 @@ Notes for anyone (human or AI) working on this site. This repository is **public
 - `logo.png` is ~268 KB; shrink it.
 - Add `robots.txt` and `sitemap.xml`.
 - Delete the unused `first.jpg`.
-- Add an About section (Justin's story + CPO badge) with an "About" link in the nav, placed between Services and Service Area. Waiting on Justin for: his answers to the blurb questions, whether to use his full name, whether to show the certification number, and whether PHTA allows the CPO logo (until then, use an original badge design, not PHTA's logo).
+- About section is built on branch `about-section` (preview: about-section.justinsocpools-site.pages.dev), awaiting Larry's OK to merge. Uses Larry's rewrite of Justin's notes. Still open with Justin: certification date (he said Dec 6; the certificate says Dec 11, so the site says "December 2026"), full name, showing the cert number, PHTA logo permission.
+- No menu on phones: the nav links are hidden below the `lg` breakpoint and there's no mobile menu. Add a hamburger menu.
 - Copy tweaks: "fleet" wording in the Service Area section; keep the phone number from wrapping on the hero "Call" button.
 
 ## Change log
