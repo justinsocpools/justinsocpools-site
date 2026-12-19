@@ -8,7 +8,7 @@ Notes for anyone (human or AI) working on this site. This repository is **public
 - **Based in:** City of Orange, CA. Serves all of Orange County, from North OC down to Rancho Santa Margarita (RSM).
 - **Phone:** (714) 931-6879 · **Email on site:** justin@justinsocpools.com
 - **Services:** weekly pool cleaning, pool & spa maintenance visits, equipment diagnostics/repair (pumps, filters, heaters, salt systems, automatic cleaners).
-- **Credentials:** ~10 years in the trade. PHTA-certified Pool & Spa Operator (details to confirm before publishing).
+- **Credentials:** ~10 years in the trade. Certified Pool & Spa Operator (CPO) from the Pool & Hot Tub Alliance (PHTA), certified December 2026, valid through 2031. Don't post the certificate itself (PDF or image); show it as a badge in the About section.
 - **Branding:** logo and marketing images are made by Samantha (Justin's wife). Tone: honest, local, owner-operated. Avoid overstated claims ("fleet", "team") for what is a one-person business.
 
 ## How the site works
@@ -48,7 +48,7 @@ Notes for anyone (human or AI) working on this site. This repository is **public
 - `logo.png` is ~268 KB; shrink it.
 - Add `robots.txt` and `sitemap.xml`.
 - Delete the unused `first.jpg`.
-- Add an About section (Justin's story + PHTA certification) with an "About" link in the nav.
+- Add an About section (Justin's story + CPO badge) with an "About" link in the nav, placed between Services and Service Area. Waiting on Justin for: his answers to the blurb questions, whether to use his full name, whether to show the certification number, and whether PHTA allows the CPO logo (until then, use an original badge design, not PHTA's logo).
 - Copy tweaks: "fleet" wording in the Service Area section; keep the phone number from wrapping on the hero "Call" button.
 
 ## Change log
