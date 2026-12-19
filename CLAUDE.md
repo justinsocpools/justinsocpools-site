@@ -15,7 +15,7 @@ Notes for anyone (human or AI) working on this site. This repository is **public
 
 - **One page:** `index.html`, with section anchors `#services`, `#about`, `#service-area`, `#contact`, plus pop-up modals (`weekly-modal`, `maintenance-modal`, `equipment-modal`, `privacy-modal`) opened with `openModal(id)` / `closeModal(id)`.
 - **Styling:** Tailwind CSS loaded from the CDN (`cdn.tailwindcss.com`). Utility classes, plus one small inline `<style>` (`scroll-margin-top` on sections so menu jumps clear the sticky header).
-- **Images:** `/assets/images/` (`logo.png`, `justin.jpg`, `3signs.jpg`, `filter.jpg`, `green2clean.jpg`). `favicon.ico` sits in the root. `first.jpg` in the root is an old placeholder and is unused.
+- **Images:** `/assets/images/` (`logo.png`, `cpo-logo.png`, `justin.jpg`, `3signs.jpg`, `filter.jpg`, `green2clean.jpg`). `favicon.ico` sits in the root. `first.jpg` in the root is an old placeholder and is unused.
 - **Contact form** (`#lead-form`, handled by `handleFormSubmit` in the inline script) posts to two places:
   1. A Google Apps Script web app (in Justin's Google account), which appends the lead to a Google Sheet used as a lightweight CRM.
   2. Web3Forms (free plan), which emails the lead. Its access key is public by design.
@@ -56,3 +56,4 @@ Notes for anyone (human or AI) working on this site. This repository is **public
 
 - 2026-12-19: Restored the missing closing `</div>` on `equipment-modal` (footer and privacy policy were hidden). Replaced literal `**asterisks**` in the privacy policy with bold text.
 - 2026-12-19: Added the About section (Justin's story, original CPO badge, quick facts) and an "About" menu link. Menu jumps now stop below the sticky header.
+- 2026-12-19: Replaced the shield icon in the About certification badge with the official CPO logo.
